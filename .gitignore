@@ -1,0 +1,33 @@
+# Xcode
+*.xcuserstate
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Secrets - NEVER commit these
+*.env
+**/Secrets.swift
+**/secrets.json
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Claude Code
+.claude/
